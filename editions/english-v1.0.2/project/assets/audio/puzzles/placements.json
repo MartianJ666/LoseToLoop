@@ -1,0 +1,37 @@
+{
+  "06": {
+    "placement": "唱片清胶与拼合",
+    "user_review": "优美，优雅",
+    "status": "当前候选"
+  },
+  "08": {
+    "placement": "旋律木盒、录音照片配对、铜环",
+    "user_review": "悬疑",
+    "status": "当前候选"
+  },
+  "09": {
+    "placement": "旧照片、纸条、风铃",
+    "user_review": "舒缓，温馨",
+    "status": "当前候选"
+  },
+  "10": {
+    "placement": "三轨对齐、记忆导线；试听时让位",
+    "user_review": "悬疑",
+    "status": "当前候选"
+  },
+  "11": {
+    "placement": "午后包裹调查",
+    "user_review": "管弦，优美",
+    "status": "当前候选"
+  },
+  "13": {
+    "placement": "门前人物、记忆选择、归档与后段封装",
+    "user_review": "管弦，优美，忧伤",
+    "status": "当前候选"
+  },
+  "15": {
+    "placement": "双侧录音、脚步、唱针与母盘；试听时让位",
+    "user_review": "氛围，悬疑",
+    "status": "当前候选"
+  }
+}

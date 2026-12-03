@@ -1,0 +1,186 @@
+{
+  "title": "Closing Track",
+  "tagline": "Two quiet memories. One record left behind.",
+  "targets": {
+    "stage1": {
+      "reference_audio": "ref_rain_a",
+      "required_env": "rain",
+      "required_rhythm": "rhythm_a",
+      "solution": [
+        0,
+        1,
+        0
+      ]
+    },
+    "stage2": {
+      "reference_audio": "ref_quiet_a",
+      "required_env": "quiet",
+      "required_rhythm": "rhythm_a",
+      "solution": [
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  "story_beats": [
+    {
+      "id": "intro_01",
+      "text": "My first night shift at the record shop. Maya finished her last shift yesterday.",
+      "trigger": "game_start"
+    },
+    {
+      "id": "intro_02",
+      "text": "She left me recordings of the shop: one during the rain, one after it stopped.",
+      "trigger": "game_start_cont"
+    },
+    {
+      "id": "intro_03",
+      "text": "Her note says: \"A welcome gift. Match the pieces and hear what a night here sounds like.\"",
+      "trigger": "read_note"
+    },
+    {
+      "id": "intro_04",
+      "text": "I need one take each from the counter, window, and door. The reference tells me which moment to find.",
+      "trigger": "look_around"
+    },
+    {
+      "id": "stage1_match",
+      "text": "The three pieces belong to the same rainy moment. Together, they let me hear that part of her night.",
+      "trigger": "stage1_complete"
+    },
+    {
+      "id": "stage2_intro",
+      "text": "The other side holds the shop after the rain. I can find its three matching pieces now.",
+      "trigger": "stage2_start"
+    },
+    {
+      "id": "stage2_match",
+      "text": "Both moments are complete. Together, the matching takes recreate the sounds of her shift.",
+      "trigger": "stage2_complete"
+    },
+    {
+      "id": "outro_01",
+      "text": "I slide Maya's completed vinyl into its paper sleeve.",
+      "trigger": "pickup_record"
+    },
+    {
+      "id": "outro_02",
+      "text": "I turn off the shop lights and take the record to the entrance.",
+      "trigger": "exit_shop"
+    }
+  ],
+  "ui": {
+    "start": "Start",
+    "continue": "Continue",
+    "settings": "Settings",
+    "play_reference": "Reference",
+    "replay": "Replay",
+    "listen": "Listen",
+    "keep": "Keep",
+    "reconsider": "Release",
+    "undo": "Undo",
+    "redo": "Redo",
+    "review": "Review All",
+    "help": "Help",
+    "mute": "Mute",
+    "resume": "Resume",
+    "back": "Back",
+    "guide_stage1": "Match all 3 spots to the rain reference.",
+    "guide_stage2": "Match all 3 spots to the quiet reference.",
+    "counter": "Counter",
+    "window": "Window",
+    "door": "Door",
+    "track_a": "Take 1",
+    "track_b": "Take 2",
+    "rhythm_long_short": "Pattern: Long-Short-Short",
+    "rhythm_short_long": "Pattern: Short-Short-Long",
+    "env_rain": "Background: Rain",
+    "env_quiet": "Background: Quiet Room",
+    "brand": "Lose To Loop",
+    "demo_badge": "Demo Preview",
+    "window_title": "Closing Track",
+    "round_rain": "Round 1: Rainy Take",
+    "round_quiet": "Round 2: Quiet Take",
+    "focus_prompt": "Click a spot, compare its two takes, and keep a matching one.",
+    "take_prompt": "Compare both takes and choose one to keep.",
+    "keep_prompt": "Keep this take for the mix.",
+    "kept_count": "%d/3 matched",
+    "reference_active": "Playing reference track.",
+    "reference_needed": "Listen to the counter reference first.",
+    "listen_on": "Previewing Take",
+    "listen_off": "Stop Preview",
+    "compare": "Mix All Kept",
+    "stop": "Stop",
+    "back_to_title": "Title Screen",
+    "quit": "Quit",
+    "restart_title": "Abandon Shift?",
+    "restart_body": "Reset all progress and restart this shift from zero.",
+    "restart_confirm": "Restart Shift",
+    "cancel": "Cancel",
+    "audio_clues": "Visual Clues",
+    "reduced_motion": "Reduce Motion",
+    "master_volume": "Master Volume",
+    "music_volume": "Music Volume",
+    "effects_volume": "Effects Volume",
+    "fullscreen": "Fullscreen",
+    "review_title": "Active Mix Review",
+    "review_empty": "No takes kept yet. Select sounds across the shop.",
+    "hint_title": "Shift Notes",
+    "note_title": "Maya's Note",
+    "note_continue": "Put Note Down",
+    "pause_title": "Break",
+    "continue_to_quiet": "Begin Round 2",
+    "leave_shop": "Leave Shop",
+    "end_title": "Shift Ended",
+    "finish": "Finish Shift",
+    "settings_title": "Audio & Display",
+    "settings_back": "Apply & Close",
+    "reference_label": "Reference",
+    "kept_label": "Kept Take",
+    "environment_label": "Ambience",
+    "rhythm_label": "Beat Pattern",
+    "new_game": "New Shift",
+    "record_saved": "Sound kept in turntable mix.",
+    "no_focus": "Select a spot to listen closer.",
+    "original_demo_audio": "Music by RinGin. Temporary rhythm and rain clues.",
+    "controls_help": "Click spots to hear past takes. Match ambience and beat to reference."
+  },
+  "hints": {
+    "stage1": [
+      "Play the reference: a counter rhythm with rain in the background.",
+      "At each spot, compare the two takes. Listen for matching background and rhythm.",
+      "Keep one rainy take from each spot with the long-short-short pattern."
+    ],
+    "stage2": [
+      "Play the second reference. The rain has stopped; the rhythm is still long-short-short.",
+      "Find the counter, window, and door takes recorded in the quiet shop.",
+      "Keep one quiet take from each spot with the long-short-short pattern."
+    ]
+  },
+  "feedback": {
+    "take_kept": "Sound kept. It now plays along with your other choices.",
+    "take_released": "Sound released. It stops playing with the others.",
+    "mismatch_env": "The background sound does not match the reference.",
+    "mismatch_rhythm": "The rhythm pattern does not match the reference.",
+    "mismatch_both": "Neither the background nor the rhythm matches.",
+    "stage_solved": "All three sounds match and play together cleanly."
+  },
+  "ending": [
+    {
+      "id": "end_01",
+      "text": "Maya left the vinyl as a handover gift for the next night clerk.",
+      "trigger": "fade_in_record"
+    },
+    {
+      "id": "end_02",
+      "text": "The shop bell chimes overhead as I step out onto the pavement.",
+      "trigger": "show_lights_off"
+    },
+    {
+      "id": "end_03",
+      "text": "I lock the entrance door from outside and head home.",
+      "trigger": "credits_roll"
+    }
+  ]
+}

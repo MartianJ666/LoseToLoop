@@ -1,0 +1,15 @@
+extends RefCounted
+const INK=Color("#151c1c")
+const SURFACE=Color("#202727")
+const TEXT=Color("#eee5d2")
+const MUTED=Color("#b2b3a3")
+const PAPER=Color("#d9c7a3")
+const PAPER_INK=Color("#35372e")
+const ACCENT=Color("#d3a367")
+const RUST=Color("#ae7660")
+const RULE=Color("#59635c")
+const FONT=preload("res://assets/fonts/HarmonyOS_Sans_SC_Bold.ttf")
+const BODY_FONT=preload("res://assets/fonts/HarmonyOS_Sans_SC_Regular.ttf")
+const MEDIUM_FONT=preload("res://assets/fonts/HarmonyOS_Sans_SC_Medium.ttf")
+const ENTER=.26
+const BACK=.22

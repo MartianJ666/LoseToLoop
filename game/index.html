@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>失谐周期 - Demo</title>
+  <style>
+    :root {
+      --surface-0: #05070C;
+      --surface-1: #0A0D12;
+      --surface-2: #0F131C;
+      --surface-3: #161D2B;
+      --accent: #38BDF8;
+      --accent-dim: #1E3A5F;
+      --text: #E5E7EB;
+      --text-dim: #9CA3AF;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'HarmonyOS Sans', -apple-system, sans-serif;
+      background: var(--surface-0);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .title {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.05em;
+    }
+
+    .subtitle {
+      color: var(--text-dim);
+      margin-bottom: 3rem;
+      font-size: 0.9rem;
+    }
+
+    .deck {
+      background: var(--surface-2);
+      border-radius: 1rem;
+      padding: 2rem;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+    }
+
+    .player {
+      background: var(--surface-3);
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .player-title {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-dim);
+      margin-bottom: 1rem;
+    }
+
+    .vinyl {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #0a0a0a 40%, #000 100%);
+      margin: 0 auto 1.5rem;
+      position: relative;
+      box-shadow: inset 0 0 20px rgba(0,0,0,0.8);
+    }
+
+    .vinyl::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      background: var(--surface-0);
+      border: 2px solid var(--surface-3);
+    }
+
+    .vinyl.spinning {
+      animation: spin 3s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 48px;
+      background: var(--surface-1);
+      border-radius: 8px;
+      position: relative;
+      cursor: pointer;
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent-dim);
+      transition: width 0.1s linear;
+    }
+
+    .progress-handle {
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 16px;
+      height: 16px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(56, 189, 248, 0.4);
+      transition: left 0.1s linear;
+    }
+
+    .time-display {
+      font-size: 0.875rem;
+      color: var(--text-dim);
+      margin-bottom: 1rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .controls {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 0.625rem 1.25rem;
+      border: none;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--surface-0);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    button:hover {
+      background: #60D5FF;
+      transform: translateY(-1px);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    button.secondary {
+      background: var(--surface-1);
+      color: var(--text);
+    }
+
+    button.secondary:hover {
+      background: var(--surface-3);
+    }
+
+    .status {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: var(--surface-3);
+      border-radius: 0.75rem;
+      min-height: 100px;
+    }
+
+    .status-title {
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+    }
+
+    .hint {
+      line-height: 1.6;
+      color: var(--text-dim);
+      font-size: 0.9rem;
+    }
+
+    .success {
+      color: #6EE7B7;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="title">失谐周期</h1>
+  <p class="subtitle">第二章：雨中的敲击 - 核心机制 Demo</p>
+
+  <div class="deck">
+    <!-- Player A -->
+    <div class="player">
+      <div class="player-title">唱机 A - 熟悉的停顿</div>
+      <div class="vinyl" id="vinylA"></div>
+      <div class="progress-bar" id="progressA">
+        <div class="progress-fill" id="fillA"></div>
+        <div class="progress-handle" id="handleA"></div>
+      </div>
+      <div class="time-display" id="timeA">0:00 / 0:00</div>
+      <div class="controls">
+        <button id="playA">播放</button>
+        <button class="secondary" id="pauseA">暂停</button>
+        <button class="secondary" id="resetA">重置</button>
+      </div>
+    </div>
+
+    <!-- Player B -->
+    <div class="player">
+      <div class="player-title">唱机 B - 雨声中的秘密</div>
+      <div class="vinyl" id="vinylB"></div>
+      <div class="progress-bar" id="progressB">
+        <div class="progress-fill" id="fillB"></div>
+        <div class="progress-handle" id="handleB"></div>
+      </div>
+      <div class="time-display" id="timeB">0:00 / 0:00</div>
+      <div class="controls">
+        <button id="playB">播放</button>
+        <button class="secondary" id="pauseB">暂停</button>
+        <button class="secondary" id="resetB">重置</button>
+      </div>
+    </div>
+
+    <!-- Status -->
+    <div class="status">
+      <div class="status-title">任务目标</div>
+      <div class="hint" id="statusText">
+        尝试调整两张唱片的播放位置，让唱片B的敲击声落入唱片A旋律的停顿中...
+      </div>
+    </div>
+  </div>
+
+  <script src="demo.js"></script>
+</body>
+</html>

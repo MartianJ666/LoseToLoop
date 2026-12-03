@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111214"><meta name="description" content="失谐周期，Windows / Android v0.9.7，文件校验。">
+<link rel="canonical" href="https://losetoloop.quastars.com/data/checksums/"><link rel="icon" href="/assets/favicon.png?v=20261023-assets">
+<link rel="stylesheet" href="/data/pages.css?v=20261023-assets"><title>文件校验 | 失谐周期</title>
+<script src="/data/checksums/check.js?v=20261011-public" defer></script></head><body>
+<a class="skip-link" href="#content">跳到正文</a>
+<header class="data-header"><a class="brand" href="/"><img src="/assets/favicon.png?v=20261023-assets" width="28" height="28" alt="">失谐周期</a><a class="home-link" href="/">返回游戏官网 ↗</a></header>
+<div class="data-shell"><nav class="data-nav" aria-label="公开资料"><a href="/data/changelog/">版本记录</a><a href="/data/checksums/" aria-current="page">文件校验</a><a href="/data/privacy-policy/">隐私政策</a></nav><main id="content"><p class="eyebrow">DOWNLOAD INTEGRITY</p><h1>文件校验</h1><p class="lead">确认下载完整，并与你选择的正式发布包一致。</p>
+<div class="page-meta">Windows / Android v0.9.7<span>2026 年 10 月 20 日</span><span>算法：SHA-256</span></div>
+<p class="intro">下面的数值对应官网提供的原始 ZIP / APK 文件。请在解压或安装前核对；文件名相同并不能证明内容相同，计算结果应与完整的 64 位 SHA-256 一致。</p>
+<div class="file-list"><article class="file-card"><div class="file-heading"><h2>Windows v0.9.7 试玩包</h2></div>
+<p class="filename">LoseToLoop-Windows-v0.9.7.zip</p><dl class="file-spec"><div><dt>文件大小</dt><dd>190,372,387 字节 / 181.55 MiB</dd></div><div><dt>SHA-256</dt><dd><code class="digest" id="hash-windows">7f429e0b1f0e7da94a74405400a3dba1049fd42d8608a02f78a0282c6bf1a592</code></dd></div></dl>
+<button class="button copy" type="button" data-copy="hash-windows">复制 SHA-256</button></article><article class="file-card"><div class="file-heading"><h2>Android v0.9.7 试玩包</h2></div>
+<p class="filename">LoseToLoop-v0.9.7-release.apk</p><dl class="file-spec"><div><dt>文件大小</dt><dd>205,520,488 字节 / 196.00 MiB</dd></div><div><dt>SHA-256</dt><dd><code class="digest" id="hash-android">11e9dbd224ece2c3d4cd4d7ec699de1740f5459b92be1b55393b0be809d76a79</code></dd></div></dl>
+<button class="button copy" type="button" data-copy="hash-android">复制 SHA-256</button></article></div><p class="copy-status" id="copy-status" role="status"></p>
+<section class="local-check"><h2>直接核对你下载的文件</h2><p>选择原始 ZIP 或 APK，在你的浏览器里计算并比较。文件只在本机读取，不会上传到服务器。</p>
+<label class="button primary" for="check-file">选择下载文件</label><input type="file" id="check-file" accept=".zip,.apk" hidden><p id="check-status" role="status" aria-live="polite">尚未选择文件</p><code class="digest" id="actual-hash"></code></section>
+<section class="methods"><h2>也可以使用系统工具</h2><h3>Windows，PowerShell</h3><p>在下载文件所在的文件夹打开 PowerShell。复制对应命令，将结果中的 Hash 与上方数值比较。</p><pre><code>Get-FileHash -Algorithm SHA256 -LiteralPath 'LoseToLoop-Windows-v0.9.7.zip'</code></pre><pre><code>Get-FileHash -Algorithm SHA256 -LiteralPath 'LoseToLoop-v0.9.7-release.apk'</code></pre><h3>macOS / Linux</h3><p>macOS 使用 <code>shasum -a 256 文件名</code>，Linux 使用 <code>sha256sum 文件名</code>。安卓设备可使用支持 SHA-256 的本地文件工具核对 APK。</p>
+<p><a href="/data/checksums/SHA256.txt">下载标准 SHA256 清单</a></p></section>
+<section class="result-guide"><h2>如果结果不一致</h2><p>先确认版本与上方对应平台一致、文件类型正确，并且下载已完成。不要修改或重新压缩原文件；请通过 TapTap 游戏页面获取当前可用版本后再核对。校验值用于判断文件是否一致，不代表对所有设备的兼容性保证。旧版校验清单可从版本记录查看。</p></section>
+<noscript><p class="notice">本页面的数值和命令无需 JavaScript。复制与浏览器内核对需要启用 JavaScript，也可以手动选中 SHA-256，使用系统工具比较。</p></noscript></main></div>
+<footer class="data-footer"><span>© 2026 Quastars，失谐周期</span><a href="/#play">前往游玩 ↗</a></footer>
+</body></html>

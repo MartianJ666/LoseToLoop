@@ -1,0 +1,14 @@
+{
+  "bpm": 80,
+  "meter": "3/4",
+  "bars": 16,
+  "loop_beats": 48,
+  "loop_seconds": 36,
+  "loop_frames": 1728000,
+  "clue_loop_seconds": 4.5,
+  "sample_rate": 48000,
+  "provenance": "RinGin Theme1 adaptive stems and phase-continuous ending; Opus reviewed configuration. Neutral puzzle cues only are synthesized; original stems unchanged.",
+  "music_gain": 0.9,
+  "melody_gain": 0.8,
+  "clue_family": "one bar in 3/4, repeats every two bars; no embedded ambient layer"
+}

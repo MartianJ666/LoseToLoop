@@ -1,0 +1,5 @@
+body:not(.js) .record-story{height:auto}
+body:not(.js) .record-stage{position:relative;height:auto;padding-block:72px}
+body:not(.js) .record-words{height:auto;display:grid;gap:48px}
+body:not(.js) .record-beat{position:static;opacity:1;transform:none}
+body:not(.js) .record-progress{display:none}

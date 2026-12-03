@@ -1,0 +1,50 @@
+{
+  "intro1": {
+    "source": "[失谐周期][intro1]_BPM80_8Bars.wav",
+    "cycle": 18.0,
+    "overlap": 0.0,
+    "tail_fade": 7.0
+  },
+  "intro2": {
+    "source": "[失谐周期][intro2]_BPM80_8Bars.wav",
+    "cycle": 18.0,
+    "overlap": 0.0,
+    "tail_fade": 7.0
+  },
+  "intro3": {
+    "source": "[失谐周期][intro3]_BPM80_8Bars.wav",
+    "cycle": 18.0,
+    "overlap": 0.0,
+    "tail_fade": 7.0
+  },
+  "theme1": {
+    "source": "[失谐周期][theme1]_BPM80_16Bars_Overlap1Bar.wav",
+    "cycle": 36.0,
+    "overlap": 2.25,
+    "tail_fade": 7.0
+  },
+  "theme2": {
+    "source": "[失谐周期][theme2]_BPM80_8Bars.wav",
+    "cycle": 18.0,
+    "overlap": 0.0,
+    "tail_fade": 7.0
+  },
+  "theme3": {
+    "source": "[失谐周期][theme3]_BPM80_16Bars_Overlap1Bar.wav",
+    "cycle": 36.0,
+    "overlap": 2.25,
+    "tail_fade": 7.0
+  },
+  "bridge1": {
+    "source": "[失谐周期][bridge1]_BPM80_8Bars.wav",
+    "cycle": 18.0,
+    "overlap": 0.0,
+    "tail_fade": 7.0
+  },
+  "bridge2": {
+    "source": "[失谐周期][bridge2]_BPM80_8Bars.wav",
+    "cycle": 18.0,
+    "overlap": 0.0,
+    "tail_fade": 7.0
+  }
+}

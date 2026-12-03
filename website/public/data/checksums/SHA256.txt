@@ -1,0 +1,2 @@
+7f429e0b1f0e7da94a74405400a3dba1049fd42d8608a02f78a0282c6bf1a592  LoseToLoop-Windows-v0.9.7.zip
+11e9dbd224ece2c3d4cd4d7ec699de1740f5459b92be1b55393b0be809d76a79  LoseToLoop-v0.9.7-release.apk

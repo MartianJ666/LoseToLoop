@@ -1,0 +1,40 @@
+# Local editor data and dependencies
+**/.godot/
+**/node_modules/
+**/__pycache__/
+.tools/
+.tmp/
+*.pyc
+*.log
+*.err
+
+# Local exports and render intermediates
+**/builds/
+**/frames/
+**/out/
+**/qa/
+**/work/
+*.exe
+*.apk
+*.pck
+*.zip
+*.7z
+*.avi
+*.mp4
+*.mov
+*.webm
+
+# Local credentials and private records
+**/export_credentials.cfg
+**/override.cfg
+.env
+.env.*
+*.jks
+*.keystore
+*.key
+*.pem
+signing/
+*聊天记录*
+*对话记录*
+Thumbs.db
+.DS_Store

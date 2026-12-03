@@ -1,0 +1,20 @@
+声音时间轴 (80 BPM = 0.75s/beat, 3s/bar, 93s total)
+
+0-9s ripple: 水滴 + 涟漪混响
+9-15s parcel: 雨声淡入 + 纸张翻动
+15-27s shop: 雨声持续 + vinyl crackle + 脚步
+27-36s records: 翻卡片的机械音
+36-45s needle: 唱针落下 (36s) + 断续钢琴旋律 (stop at ~42s)
+45-57s bench: 机械调整音 + 敲击 (短短长, ~53s)
+57-69s memory: 温暖的钢琴 + 淡出的敲击
+69-78s redo: 两段钢琴对位 + "重来" punch
+78-93s title: 涟漪回声 + 淡出
+
+关键节拍点:
+- 9s (bar 3): 雨声进入
+- 27s (bar 9): 卡片翻动
+- 36s (bar 12): 针落
+- 42s (bar 14): 音乐停止（重要！）
+- 53s (bar 17.67): 敲击 短短长
+- 69s (bar 23): punch hit
+- 78s (bar 26): 涟漪

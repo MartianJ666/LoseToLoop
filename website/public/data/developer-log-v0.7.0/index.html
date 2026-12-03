@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111214"><meta name="description" content="失谐周期 v0.7.0 开发者日志：过载主线关卡。">
+<link rel="canonical" href="https://losetoloop.quastars.com/data/developer-log-v0.7.0/"><link rel="icon" href="/assets/favicon.png?v=20261023-assets">
+<link rel="stylesheet" href="/data/pages.css?v=20261023-assets"><style>.release figure{margin:28px 0 8px}.release figure img{width:100%;height:auto;border:1px solid #dfe3e6}.release figcaption{margin-top:10px;color:#626970;font-size:12px;line-height:1.8}.release h2{font-size:23px;margin-bottom:16px}</style>
+<title>开发者日志 v0.7.0 | 失谐周期</title></head><body><a class="skip-link" href="#content">跳到正文</a>
+<header class="data-header"><a class="brand" href="/"><img src="/assets/favicon.png?v=20261023-assets" width="28" height="28" alt="">失谐周期</a><a class="home-link" href="/data/">游戏资料 ↗</a></header>
+<div class="data-shell"><nav class="data-nav" aria-label="公开资料"><a href="/data/changelog/">版本记录</a><a href="/data/developer-log-v0.7.0/" aria-current="page">开发者日志</a><a href="/data/checksums/">文件校验</a><a href="/data/privacy-policy/">隐私政策</a></nav><main id="content"><p class="eyebrow">DEVELOPMENT LOG / 2026.10.14</p>
+<h1>让六段记忆一起落针</h1><p class="lead">v0.7.0 把「过载」接入第一章之后的主线，继续讲一个人如何面对同时涌来的记忆。</p>
+<article class="release"><div class="release-meta"><span class="badge">主线后段</span><time datetime="2026-10-14">2026 年 10 月 14 日</time><span>Quastars</span></div>
+<section><h2>本期进展</h2><p>这次我们把「过载」做进了主线。第一章归档后，玩家会收到一个没有寄件人的包裹。照片、铜盒和黑唱针把调查带到唱片行之外，也把问题带回店主自己身上：六段记忆同时播放时，人还能不能听见自己？</p>
+<p>玩法围绕这个问题展开。玩家先拆开包裹、查看照片背面，再对齐铜盒的凹槽并安装唱针。随后需要把六段记忆接入刻录路线，排除原地循环，并让两条内圈各自不超过三段。路线完成后，玩家按住唱片边缘重新刻录，再把唱片收回母盒。它不是单独的挑战菜单，而是第一章之后继续发生的主线。</p>
+<figure><img src="/data/developer-log-v0.7.0/overload-route.png?v=20261023-assets" alt="过载关卡：六段记忆与唱针之间的刻录路线" loading="lazy"><figcaption>开发过程截图：六段记忆都要保留，玩家需要找到能让它们抵达唱针的路线。</figcaption></figure>
+<p>这一轮也重新检查了关卡里的指引和错误反馈。过去有些提示只讲氛围，玩家却不知道该点哪里、拖多远或哪条路线需要调整。现在提示会说明对应动作，例如检查露在最上面的绳头、沿照片背面的压痕对齐铜环，或点击循环路线上的接点改变方向。鼠标与模拟触屏流程都重新跑过，关键操作、暂停、静音和局部存档也一并检查。</p></section>
+<section><h2>问题与风险</h2><p>「过载」目前是未完主线的一段，不是完整结局。后续人物关系和故事走向还没有定稿；部分记忆画面与声音仍是占位素材，不能代表最终美术和配音。自动化鼠标与触屏测试通过了，但 Android APK 没有在实体设备上安装验证，实际机型的触控和性能仍待确认。</p>
+<p>路线谜题需要玩家理解“六段都保留、避开循环、分流内圈”这几条规则。自动化流程可以证明谜题能够完成，却不能代替新玩家是否看懂。我们还需要观察玩家会在哪个接点停下来，以及提示是否在公布答案前提供了足够线索。</p></section>
+<section><h2>下期计划</h2><p>下一步会先收集实际试玩反馈，重点看包裹到刻录这段是否连贯、路线规则是否容易理解，以及结束后的选择有没有分量。然后再按卡住的位置调整线索和提示。我们也会继续补齐后续剧情与场景表现，并安排 Android 真机检查；在故事和素材稳定之前，不把这段内容当作全游戏结局。</p></section>
+<div class="page-actions"><a class="button primary" href="/data/changelog/#v0-7-0">查看 v0.7.0 更新内容</a><a class="button" href="/">返回游戏官网</a></div></article></main></div>
+<footer class="data-footer"><span>© 2026 Quastars，失谐周期</span><a href="/data/changelog/#v0-7-0">v0.7.0 更新内容 ↗</a></footer></body></html>
